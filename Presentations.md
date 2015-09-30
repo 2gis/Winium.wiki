@@ -4,8 +4,7 @@
 ## Talks
 **[UI test automation for Windows and Windows Phone](http://2015.codefest.ru/lecture/1024)** [in Russian :ru:]
 
-Code Fest (March 28, Novosibirsk, Russia)
-
+Code Fest (March 28, Novosibirsk, Russia)  
 _Автоматизация UI тестирования под Windows и Windows Phone_
 
  - [Slides](http://www.slideshare.net/codefest/winium)
@@ -13,9 +12,11 @@ _Автоматизация UI тестирования под Windows и Window
 
 ***
 
-**Winium – Selenium for Windows Phone & Desktop** + **Cross platform automation with Winium and Appium** [in English :gb:]
+**Winium – Selenium for Windows Phone & Desktop** +  
+**Cross platform automation with Winium and Appium** [in English :gb:]
 
-[Appium London](http://www.meetup.com/Appium-London/events/224421624/) (September 8, London, UK) & [Mobile Test Automation](http://www.meetup.com/Mobile-Test-Automation/events/224607332/) (September 9, London, UK)
+[Appium London](http://www.meetup.com/Appium-London/events/224421624/) (September 8, London, UK)  
+[Mobile Test Automation](http://www.meetup.com/Mobile-Test-Automation/events/224607332/) (September 9, London, UK)
 
  - [Slides](http://www.slideshare.net/NickAbalov/windows-phone-and-desktop-test-automation-london-september-2015)
  - [Video](http://meetupvideo.com/2015/09/09/windows-phone-automation-and-windows-desktop-automation-with-nikolai-abalov/) (or direct youtube links [Part 1](https://youtu.be/gZQa50jWKas) and [Part 2](https://youtu.be/jQ_I8yFtxT4))
