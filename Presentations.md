@@ -24,4 +24,4 @@ _Автоматизация UI тестирования под Windows и Window
 
 **Winium.Desktop: Selenium for Windows Desktop Applications** [in Russian :ru:]  
 _Winium.Desktop: Selenium для desktop-приложений под Windows_
-- [Article on Habrahabr](http://habrahabr.ru/company/2gis/blog/263347/#first_unread)
+- [Article on Habrahabr](http://habrahabr.ru/company/2gis/blog/263347/)
