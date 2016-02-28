@@ -22,10 +22,12 @@ _Автоматизация UI тестирования под Windows и Window
 
 ## Articles
 
-**Winium.Desktop: Selenium for Windows Desktop Applications** [in Russian :ru:]  
+**Winium.Desktop – Selenium for Windows-based Desktop Applications**  
 _Winium.Desktop: Selenium для desktop-приложений под Windows_
-- [Article on Habrahabr](http://habrahabr.ru/company/2gis/blog/263347/)
+- [Article on Habrahabr](http://habrahabr.ru/company/2gis/blog/263347/) [in Russian :ru:]
+- [Article on Badoo Tech Blog](https://techblog.badoo.com/blog/2016/01/25/winium-desktop-selenium-for-windows-based-desktop-applications/) [in English :gb:]  
 
-**Winium: for Windows Phone Applications** [in Russian :ru:]  
+**Winium – Now for Windows Phone**  
 _Winium: теперь для Windows Phone_
-- [Article on Habrahabr](http://habrahabr.ru/company/2gis/blog/271217/)
+- [Article on Habrahabr](http://habrahabr.ru/company/2gis/blog/271217/) [in Russian :ru:]  
+- [Article on Badoo Tech Blog](https://techblog.badoo.com/blog/2016/02/17/winium-now-for-windows-phone/) [in English :gb:]  
